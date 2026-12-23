@@ -1,0 +1,25 @@
+venv/
+models/
+retouched/
+__pycache__/
+.pytest_cache/
+# Keep client photos out of the repository
+*.nef
+*.NEF
+*.cr2
+*.CR2
+*.cr3
+*.CR3
+*.arw
+*.ARW
+*.raf
+*.RAF
+*.dng
+*.DNG
+*.jpg
+*.JPG
+*.jpeg
+*.tif
+*.tiff
+*.psd
+*.png
