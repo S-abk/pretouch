@@ -8,6 +8,18 @@ It takes the repetitive first pass off your hands so you can spend your time on
 the pictures that need you. It runs on your own computer: your photos are never
 uploaded, and your originals are never changed.
 
+![Portrait of a woman in a yellow knit cap, before and after retouching](examples/before_after.jpg)
+
+At full size, the red spot is healed and the pores and fine lines are still there:
+
+![Close-up of the cheek and eye at 100%, before and after retouching](examples/closeup.jpg)
+
+<sub>Default settings, nothing done by hand. Photo:
+[Knit cap and neck warmer in complementary colors](https://commons.wikimedia.org/wiki/File:Knit_cap_and_neck_warmer_in_complementary_colors.jpg)
+by Tobias ToMar Maier, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped and
+retouched with Pretouch. The photographer states that the person shown agreed to
+publication under a free licence.</sub>
+
 ## What it does
 
 | Step | What changes | What stays |
@@ -92,7 +104,7 @@ and the hidden command window are new, and have only been run against stand-ins.
 ## Known limits
 
 - **Look at every result.** This is a first pass, not a finished retouch.
-- Tested on 33 portraits: 7 at full resolution and 26 small ones. Heavy acne and
+- Tested on 34 portraits: 8 at full resolution and 26 small ones. Heavy acne and
   freckles have not been tested at full resolution.
 - Google reports that its skin model is least accurate on the darkest skin tones
   it measured (68% overlap, against 77% overall). Check edges with `--mask`, and
@@ -117,4 +129,5 @@ in it agreed to it being public. To run the tests, which need no photos or model
 
 ## Licence
 
-[MIT](LICENSE). Libraries and models are credited in [THIRD_PARTY.md](THIRD_PARTY.md).
+[MIT](LICENSE) for the code. The example photos are
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Libraries, models and photos are credited in [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -23,3 +23,5 @@ __pycache__/
 *.tiff
 *.psd
 *.png
+# The credited example photos in the README
+!examples/*.jpg

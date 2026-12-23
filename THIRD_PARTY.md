@@ -1,4 +1,4 @@
-# Third-party software and models
+# Third-party software, models and photos
 
 This repository contains no third-party code or model files. Setup installs the
 libraries below, and the first run downloads the two models from Google.
@@ -19,3 +19,12 @@ libraries below, and the first run downloads the two models from Google.
 | [Selfie Multiclass](https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Multiclass) | Finding skin | Model card states Apache-2.0 |
 
 The tool checks each model against a known fingerprint before using it.
+
+## Example photos
+
+`examples/before_after.jpg` and `examples/closeup.jpg` are made from
+[Knit cap and neck warmer in complementary colors](https://commons.wikimedia.org/wiki/File:Knit_cap_and_neck_warmer_in_complementary_colors.jpg)
+by Tobias ToMar Maier, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+They were cropped, retouched with Pretouch, and labelled, and are shared under the
+same licence. The photographer states on that page that the person shown
+specifically consented to publication under a free licence.
